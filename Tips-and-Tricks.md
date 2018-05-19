@@ -1,6 +1,6 @@
 Welcome to the Editing Tips and Tricks wiki!
 
-## To Add XML content in github wiki: 
+## To add XML content in github wiki: 
 Please click this link here for details
 [how do I correctly paste multi-line xml snippet to github wiki when using markdown](https://stackoverflow.com/questions/9751548/how-do-i-correctly-paste-multi-line-xml-snippet-to-github-wiki-when-using-markdo?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)
 
