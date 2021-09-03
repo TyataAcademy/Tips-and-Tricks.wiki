@@ -4,4 +4,4 @@
 
 ### Solution: 
 We have to set 'Code Change?' to Yes and choose 'Source Control Tool*' to GitHub
-Then we can go back to GitHub pull request add this comment-> Retest this please
+Then we can go back to GitHub pull request add this comment-> `Retest this please`
